@@ -1,0 +1,1 @@
+# altafmalikryk.github.io
